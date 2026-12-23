@@ -1,95 +1,56 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:FF6A00,100:FFB347&height=180&section=header&text=Gabriel&fontSize=64&fontColor=ffffff&fontAlignY=36&desc=UX%20%26%20Behavioral%20Design%20%E2%80%A2%20Creative%20Tech&descAlignY=58&descSize=18&animation=fadeIn" width="100%" alt="Gabriel: UX and Behavioral Design"/>
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/hero-still.webp"/><img src="assets/hero.webp" width="100%" alt="Gabriel, Creative and Tech Lead at E3 Company. I design how people decide. Behavioral science, interface and code, all the way to production."/></picture>
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=22&duration=2800&pause=900&color=FF6A00&center=true&vCenter=true&width=640&lines=I+design+how+people+decide.;Choice+architecture+over+decoration.;Behavioral+science%2C+shipped+as+product.;Every+screen+is+a+decision+environment." alt="Typing intro"/>
-</p>
+I lead creative and technology at **[E3 Company](https://e3digitalagencia.com)**, a marketing, sales and software company for law firms in Brazil.
 
-<p align="center">
-  <a href="https://github.com/gabape4-gif"><img src="https://komarev.com/ghpvc/?username=gabape4-gif&color=FF6A00&style=flat-square&label=profile+views" alt="profile views"/></a>
-  <img src="https://img.shields.io/badge/based_in-Brazil-FF6A00?style=flat-square" alt="Brazil"/>
-  <img src="https://img.shields.io/badge/focus-legal_tech-222?style=flat-square" alt="legal tech"/>
-</p>
-
-## About
-
-Creative and Tech lead at **E3 Digital**, a solutions hub for law firms in Brazil.
-
-My core discipline is **user experience grounded in behavioral science**. I map how a person actually reaches a decision (the friction, the doubts, the shortcuts the brain takes) and design the interface around that path. The strategy, the research and the decision architecture are mine.
-
-For the build I work AI-first: I pair with LLM agents to ship production code fast, which lets a behavioral hypothesis go from whiteboard to a live A/B test in days instead of sprints.
-
-## Method
-
-```mermaid
-flowchart LR
-    A[Discover<br/>JTBD interviews<br/>heuristic audit] --> B[Diagnose<br/>friction map<br/>decision journey]
-    B --> C[Design<br/>choice architecture<br/>bias-aware copy]
-    C --> D[Validate<br/>A/B tests<br/>funnel analytics]
-    D -->|learnings| A
-    style A fill:#FF6A00,color:#fff,stroke:#FF6A00
-    style B fill:#FF8A33,color:#fff,stroke:#FF8A33
-    style C fill:#FFA15C,color:#fff,stroke:#FFA15C
-    style D fill:#FFB347,color:#fff,stroke:#FFB347
-```
-
-## Behavioral toolkit
-
-<details open>
-<summary><b>Cognitive biases I design with</b></summary>
-<br/>
-
-- **Anchoring and decoy effect:** tiered pricing where the middle plan is the rational choice.
-- **Loss aversion:** framing the cost of inaction instead of the gain of acting.
-- **Social proof:** proof placed at the exact point of hesitation, never as a detached block.
-- **Default effect:** preselected options that match the most common intent.
-- **Scarcity and urgency:** only when real, like deadlines and limited seats.
-- **Goal gradient and Zeigarnik effect:** visible progress in multi-step flows and diagnostics.
-- **Peak-end rule:** designing the last screen of a flow as carefully as the first.
-- **Serial position effect:** the strongest argument opens, the second strongest closes.
-- **Authority bias:** credentials surfaced where the risk feels highest.
-- **Cognitive load, Hick's law and Fitts's law:** fewer choices per screen, bigger targets for the primary action.
-
-</details>
-
-<details>
-<summary><b>Frameworks and methodologies</b></summary>
-<br/>
-
-- Fogg Behavior Model (B = MAP) to diagnose why a user does not act
-- COM-B and the EAST framework (Easy, Attractive, Social, Timely)
-- Jobs to be Done for research and positioning
-- Double Diamond for discovery and delivery
-- Nielsen's 10 usability heuristics for audits
-- Hook Model for retention loops
-- Kano Model for feature prioritization
-- AARRR pirate metrics to read the funnel
-
-</details>
+My work starts with how a person reaches a decision: what they doubt, where they stall, what makes them trust. Then I turn that into interfaces, campaigns and products, and I ship them myself. I pair with AI agents to write the code, so an idea from the morning can be online by the end of the day.
 
 ## Selected work
 
-- **[Accident benefit landing page](https://lp-auxilio-acidente-nine.vercel.app):** 16 sections, each one built on a specific cognitive bias for a social security law practice.
-- **[A Maleta do Advogado](https://maleta-lp-v2.vercel.app):** sales page for a digital product with a scroll-driven 3D briefcase, anchored three-tier pricing and pain-first plan cards.
-- **[Minutta AI agent](https://minutta-lp-ia.vercel.app):** landing page for a legal CRM with an animated chat hero and motion kanban boards that show the product before asking for the lead.
-- **E3 Diagnostic:** maturity assessment for law firms that turns answers into a personalized PDF report.
-- **Ultra.Art:** in-browser Instagram carousel generator with 15 templates and AI-written copy.
+<p align="center">
+<a href="https://wiser-law-lp.vercel.app"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/wiser-still.webp"/><img src="assets/wiser.webp" width="49%" alt="Wiser Law: ads, AI creatives, video and CRM in one place for lawyers"/></picture></a>
+<a href="https://minutta-lp-ia.vercel.app"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/minutta-still.webp"/><img src="assets/minutta.webp" width="49%" alt="Minutta: legal CRM with an AI agent that replies day and night"/></picture></a>
+<a href="https://maleta-lp-v2.vercel.app"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/maleta-still.webp"/><img src="assets/maleta.webp" width="49%" alt="A Maleta do Advogado: sales page led by a briefcase in 3D that follows the scroll"/></picture></a>
+<a href="https://e3digitalagencia.com"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/e3-still.webp"/><img src="assets/e3.webp" width="49%" alt="E3 Company: the agency site, rebuilt with GSAP and diffuse light"/></picture></a>
+</p>
+
+- **[Wiser Law](https://wiser-law-lp.vercel.app)** lets a lawyer run their own campaigns: an AI ads manager, image and video creatives, and a CRM.
+- **[Minutta](https://minutta-lp-ia.vercel.app)** is a CRM for law firms. The page opens with a live chat and moving boards, so visitors see the product working before the form.
+- **[A Maleta do Advogado](https://maleta-lp-v2.vercel.app)** sells a toolkit with three anchored plans, each one opening with the problem it solves.
+- **[E3 Company](https://e3digitalagencia.com)** is the institutional site, with copy, motion and performance treated as one job.
+
+## Tools I build for the team
+
+<a href="https://e3-frutas.vercel.app"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/systems-still.webp"/><img src="assets/systems.webp" width="100%" alt="Ten tools, all named after fruit: Caju, Acerola, Graviola, Pitanga, Seriguela, Manga, Cajá, Catolé, Umbu and Jabuticaba"/></picture></a>
+
+- **Content:** Caju turns a brief into finished carousels. Acerola starts production from a form. Graviola edits raw footage into Reels. Pitanga schedules Instagram and LinkedIn. Seriguela runs the daily editorial queue. Manga collects the leads who comment on a post.
+- **Sales and media:** Cajá manages paid traffic with an AI copilot. Catolé reviews sales calls against our playbook.
+- **For lawyers:** Umbu runs social security calculations. Jabuticaba turns contracts into editable fields and clean PDFs.
+
+## How I work
+
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/method-still.webp"/><img src="assets/method.webp" width="100%" alt="Four steps in a loop. Discover: interviews and heuristic audits. Diagnose: friction map of the whole decision. Design: choice architecture, interface and copy. Validate: real usage, funnel data and tests."/></picture>
+
+<details>
+<summary><b>The behavioral science I use most</b></summary>
+<br/>
+
+- **Anchoring and decoy:** three plans, with the middle one as the easy choice.
+- **Loss aversion:** showing what waiting costs.
+- **Social proof:** placed at the exact point of hesitation.
+- **Default effect:** the most common intent comes preselected.
+- **Goal gradient:** visible progress in long forms and diagnostics.
+- **Peak-end rule:** the last screen gets the same care as the first.
+- **Hick and Fitts:** fewer choices per screen, a bigger target for the main one.
+- **Scarcity:** only when the deadline or the seat limit is real.
+
+Frameworks behind it: Fogg Behavior Model, COM-B, EAST, Jobs to be Done, Nielsen's heuristics and AARRR.
+
+</details>
 
 ## Stack
 
-<p>
-  <img src="https://skillicons.dev/icons?i=figma,nextjs,react,ts,vite,tailwind,supabase,postgres,vercel,python&theme=dark" alt="stack"/>
-</p>
+**Interface:** Figma, React, Next.js, TypeScript, Tailwind, GSAP, Three.js<br/>
+**Back end:** Node, Hono, Postgres, Supabase, Neon, Cloudflare Workers, Vercel<br/>
+**AI and media:** Claude, MCP servers, agent pipelines, Python, FFmpeg, Puppeteer
 
-## Activity
-
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=gabape4-gif&show_icons=true&hide_border=true&count_private=true&include_all_commits=true&title_color=FF6A00&icon_color=FF6A00&theme=transparent" alt="GitHub stats"/>
-  <img height="165" src="https://streak-stats.demolab.com?user=gabape4-gif&hide_border=true&theme=transparent&ring=FF6A00&fire=FF6A00&currStreakLabel=FF6A00" alt="GitHub streak"/>
-</p>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/gabape4-gif/gabape4-gif/output/snake-dark.svg"/>
-  <img src="https://raw.githubusercontent.com/gabape4-gif/gabape4-gif/output/snake.svg" alt="contribution snake"/>
-</picture>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:FFB347,100:FF6A00&height=100&section=footer" width="100%" alt=""/>
+<sub>The glass on this page is real refraction, animated with GSAP and recorded frame by frame. Source in <a href="motion">motion</a>.</sub>
