@@ -5,7 +5,7 @@ import { spawnSync } from "node:child_process";
 import fs from "node:fs"; import path from "node:path"; import os from "node:os";
 const here = path.dirname(fileURLToPath(import.meta.url));
 const puppeteer = createRequire(path.join(process.env.PUPPETEER_FROM || here, "x.js"))("puppeteer");
-const [s, flag, at] = process.argv.slice(2), wide = ["hero", "systems", "method"].includes(s), FPS = wide ? 20 : 12;
+const [s, flag, at] = process.argv.slice(2), FPS = 20;
 const url = pathToFileURL(path.join(here, "index.html")).href + "?s=" + s;
 const browser = await puppeteer.launch({ headless: true, args: ["--allow-file-access-from-files"] });
 const open = async () => {
@@ -28,7 +28,7 @@ else {
   const dir = fs.mkdtempSync(path.join(os.tmpdir(), "motion-")), n = Math.round(await page.evaluate("__D") * FPS);
   for (let i = 0; i < n; i++) await snap(page, i / FPS, path.join(dir, String(i).padStart(4, "0") + ".png"));
   const ff = (a) => { const r = spawnSync("ffmpeg", ["-v", "error", "-y", ...a]); if (r.status) throw new Error(String(r.stderr) + r.signal); };
-  ff(["-framerate", FPS, "-i", path.join(dir, "%04d.png"), "-c:v", "libwebp_anim", "-pix_fmt", "yuva420p", "-q:v", wide ? "74" : "62", "-compression_level", "4", "-loop", "0", path.join(out, s + ".webp")]);
+  ff(["-framerate", FPS, "-i", path.join(dir, "%04d.png"), "-c:v", "libwebp_anim", "-pix_fmt", "yuva420p", "-q:v", "74", "-compression_level", "4", "-loop", "0", path.join(out, s + ".webp")]);
   ff(["-i", path.join(dir, "0000.png"), "-c:v", "libwebp", "-q:v", "88", path.join(out, s + "-still.webp")]);
   fs.rmSync(dir, { recursive: true });
   console.log(s, n, "frames", (fs.statSync(path.join(out, s + ".webp")).size / 1e6).toFixed(2), "MB");

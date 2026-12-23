@@ -1,5 +1,5 @@
 /* Every scene is one paused GSAP timeline on window.__tl. render.mjs seeks it frame by frame.
-   Open index.html?s=hero (hero, wiser, minutta, maleta, e3, systems, method) to watch it live. */
+   Open index.html?s=hero (hero, method) to watch it live. */
 const NS = "http://www.w3.org/2000/svg";
 const stage = document.getElementById("stage");
 const scene = new URLSearchParams(location.search).get("s") || "hero";
@@ -60,13 +60,6 @@ function hop(tl, el, x, y, at, d = .95) {
     .to(el, { scaleX: 1, scaleY: 1, duration: d * .95, ease: "elastic.out(1,.55)" }, at + d * .5);
 }
 
-const WORK = {
-  wiser: ["Wiser Law", "Ads, AI creatives, video and CRM in one place for lawyers", "wiser.jpg"],
-  minutta: ["Minutta", "Legal CRM with an AI agent that replies day and night", "minuttaia.jpg"],
-  maleta: ["A Maleta do Advogado", "Sales page led by a briefcase in 3D that follows the scroll", "maleta.jpg", 62],
-  e3: ["E3 Company", "The agency site, rebuilt with GSAP and diffuse light", "e3.jpg"],
-};
-const FRUIT = [["Caju", "#FFC233", "#FF4D2E"], ["Acerola", "#FF6B6B", "#C40024"], ["Graviola", "#A5D66B", "#2E7D32"], ["Pitanga", "#FF5A4E", "#B5121B"], ["Seriguela", "#FF7A59", "#A3175A"], ["Manga", "#FFD24D", "#FF7A00"], ["Cajá", "#FFE27A", "#F29A00"], ["Catolé", "#5BB0E0", "#1F5F8B"], ["Umbu", "#B5D96A", "#4E8F2E"], ["Jabuticaba", "#9B4DA8", "#2B0F33"]];
 const STEPS = [["Discover", "Interviews and<br>heuristic audits"], ["Diagnose", "Friction map of the<br>whole decision"], ["Design", "Choice architecture,<br>interface and copy"], ["Validate", "Real usage, funnel<br>data and tests"]];
 
 const scenes = {
@@ -87,22 +80,6 @@ const scenes = {
     });
     return D;
   },
-  systems(tl) {
-    size(1280, 356); const D = 9;
-    fog(tl, D, [[200, 380, 760, "rgba(255,120,20,.42)", 60, 24, 0], [700, 420, 760, "rgba(190,30,70,.34)", 60, 24, 2], [1160, 360, 700, "rgba(120,60,190,.34)", 50, 24, 4]]);
-    add(`<div class="h">Ten tools, all named after fruit</div>`);
-    const dock = add(`<div class="dock"></div>`);
-    const apps = FRUIT.map(([n, a, b], i) => add(`<div class="app" style="left:${i * 117 + 13}px"><i style="background:linear-gradient(160deg,${a},${b})">${n[0]}</i><span>${n}</span></div>`, dock));
-    const el = add(`<div class="lens" style="width:148px;height:162px"></div>`), X = (i) => 40 + i * 117 + 13 - 14;
-    glass(el, { r: 46, rim: 30, bend: 54 });
-    gsap.set(el, { x: X(0), y: 142 }); gsap.set(apps[0].firstChild, { scale: 1.1 });
-    for (let i = 1; i <= 10; i++) {
-      const k = i % 10, t = .3 + (i - 1) * .78, d = k ? .6 : 1.1;
-      hop(tl, el, X(k), 142, t, d);
-      tl.to(apps[i - 1].firstChild, { scale: 1, duration: .35 }, t + .1).to(apps[k].firstChild, { scale: 1.1, duration: .5, ease: "back.out(2.5)" }, t + d * .6);
-    }
-    return D;
-  },
   method(tl) {
     size(1280, 252); const D = 8;
     fog(tl, D, [[300, 300, 900, "rgba(255,98,0,.4)", 80, 20, 0], [1080, 0, 800, "rgba(255,150,60,.24)", 60, 20, 3]]);
@@ -118,22 +95,10 @@ const scenes = {
     return D;
   },
 };
-function work(tl, [name, line, src, up = 0]) {
-  size(800, 590); const D = 5;
-  const css = "position:absolute;left:0;width:800px;height:500px;";
-  add(`<img src="shots/${src}" style="${css}top:${470 - up}px;transform:scale(1.1,-1);filter:blur(14px)">`);
-  const img = add(`<img src="shots/${src}" style="${css}top:${-up}px;transform-origin:50% 45%;mask-image:linear-gradient(#000 84%,transparent)">`);
-  const card = add(`<div class="lens card"><b>${name}</b><p>${line}</p></div>`);
-  glass(card, { r: 44, rim: 36, bend: 70, blur: 6, tint: "rgba(14,9,7,.62)" });
-  const o = { a: 0 };
-  tl.to(o, { a: Math.PI * 2, duration: D, ease: "none", onUpdate: () => { gsap.set(img, { scale: 1.035 - .035 * Math.cos(o.a) }); gsap.set(card, { y: Math.sin(o.a) * 7 }); } }, 0);
-  return D;
-}
-
 (async () => {
   await document.fonts.load("600 40px Geist"); await document.fonts.ready;
   const tl = gsap.timeline({ paused: true });
-  const D = scenes[scene] ? scenes[scene](tl) : work(tl, WORK[scene]);
+  const D = scenes[scene](tl);
   await Promise.all([...document.images].map((i) => i.decode()));
   tl.progress(1).progress(0);
   window.__seek = (t) => tl.time(Math.max(t, 1e-4));
